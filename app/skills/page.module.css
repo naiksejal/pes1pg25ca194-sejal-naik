@@ -1,0 +1,99 @@
+
+.main {
+  min-height: 100vh;
+  background: #fff9fc;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 8%;
+  background: linear-gradient(120deg, #fff0f6, #f1eaff);
+}
+
+.tag {
+  display: inline-block;
+  color: #b76c91;
+  background: #fce5ef;
+  padding: 9px 17px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 22px 0;
+  color: #49394c;
+}
+
+.hero h1 span {
+  color: #cf82a8;
+}
+
+.hero p,
+.subtitle {
+  color: #806f80;
+  line-height: 1.8;
+}
+
+.skillSection {
+  padding: 70px 10%;
+  text-align: center;
+}
+
+.skillSection h2 {
+  color: #49394c;
+  font-size: 32px;
+}
+
+.subtitle {
+  margin-top: 12px;
+  margin-bottom: 35px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  text-align: left;
+}
+
+.note {
+  text-align: center;
+  padding: 60px 10%;
+  background: #fff1f7;
+}
+
+.note h2 {
+  color: #49394c;
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.note p {
+  max-width: 650px;
+  margin: auto;
+  color: #786d79;
+  line-height: 1.9;
+}
+
+@media (max-width: 850px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 37px;
+  }
+
+  .skillSection {
+    padding: 55px 7%;
+  }
+}

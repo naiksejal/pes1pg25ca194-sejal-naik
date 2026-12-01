@@ -1,0 +1,52 @@
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 8%;
+  background: #fff9fc;
+  border-bottom: 1px solid #f3e3ec;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: #49394c;
+  text-decoration: none;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: #d77da8;
+}
+
+.links {
+  display: flex;
+  gap: 32px;
+}
+
+.links a {
+  color: #655568;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.links a:hover {
+  color: #d77da8;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 18px 5%;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .links {
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

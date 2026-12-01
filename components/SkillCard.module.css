@@ -1,0 +1,39 @@
+
+.card {
+  background: #fffafd;
+  border: 1px solid #f1dce8;
+  border-radius: 18px;
+  padding: 26px;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(190, 120, 155, 0.12);
+}
+
+.icon {
+  font-size: 32px;
+  margin-bottom: 14px;
+}
+
+.card h3 {
+  color: #49394c;
+  font-size: 19px;
+  margin-bottom: 18px;
+}
+
+.skillList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.skillList span {
+  background: #f8e6ef;
+  color: #80536c;
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}

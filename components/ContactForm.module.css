@@ -1,0 +1,75 @@
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #59465b;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ebd5e2;
+  border-radius: 12px;
+  outline: none;
+  background: #fffafd;
+  color: #49394c;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: #cf82a8;
+  box-shadow: 0 0 0 3px #f8e6ef;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #b5a5b3;
+}
+
+.error {
+  padding: 12px;
+  border-radius: 10px;
+  background: #fff0f0;
+  color: #b33c55;
+  font-size: 14px;
+}
+
+.success {
+  padding: 12px;
+  border-radius: 10px;
+  background: #edf9ef;
+  color: #367747;
+  font-size: 14px;
+}
+
+.button {
+  padding: 15px;
+  border: none;
+  border-radius: 30px;
+  background: #cf82a8;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: #b96d93;
+}

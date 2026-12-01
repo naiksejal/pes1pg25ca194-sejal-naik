@@ -1,0 +1,122 @@
+
+.main {
+  min-height: 100vh;
+  background: #fff9fc;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 8%;
+  background: linear-gradient(120deg, #fff0f6, #f1eaff);
+}
+
+.tag {
+  display: inline-block;
+  color: #b76c91;
+  background: #fce5ef;
+  padding: 9px 17px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 22px 0 15px;
+  color: #49394c;
+}
+
+.hero h1 span {
+  color: #cf82a8;
+}
+
+.hero p {
+  color: #806f80;
+  line-height: 1.8;
+}
+
+.contactSection {
+  padding: 75px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.info h2 {
+  font-size: 31px;
+  color: #49394c;
+  margin: 22px 0 15px;
+}
+
+.info > p {
+  color: #786d79;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.infoCard {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 18px;
+  margin-bottom: 15px;
+  background: #fff1f7;
+  border-radius: 15px;
+}
+
+.infoCard > span {
+  font-size: 28px;
+}
+
+.infoCard h3 {
+  color: #49394c;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.infoCard p,
+.infoCard a {
+  color: #806f80;
+  font-size: 13px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.formCard {
+  padding: 35px;
+  background: #fffafd;
+  border: 1px solid #f1dce8;
+  border-radius: 22px;
+  box-shadow: 0 10px 35px rgba(190, 120, 155, 0.08);
+}
+
+.formCard h2 {
+  font-size: 25px;
+  color: #49394c;
+  margin-bottom: 10px;
+}
+
+.formCard > p {
+  color: #806f80;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+@media (max-width: 800px) {
+  .contactSection {
+    grid-template-columns: 1fr;
+    padding: 55px 7%;
+  }
+}
+
+@media (max-width: 500px) {
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .formCard {
+    padding: 23px;
+  }
+}
